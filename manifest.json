@@ -1,0 +1,69 @@
+{
+  "name": "🌳 Лесная Тропа Светлячков",
+  "short_name": "Лесная Тропа",
+  "description": "Развивающая игра для детей 3-7 лет. Развивает память, логику, внимание. 12 игр, 20 медалей, работает без интернета!",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFF9F0",
+  "theme_color": "#32CD32",
+  "prefer_related_applications": false,
+  "categories": ["education", "games"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270%200%20540%20720%27%3E%3Crect fill=%27%23FFF9F0%27 width=%27540%27 height=%27720%27/%3E%3Ctext x=%27270%27 y=%27350%27 font-size=%2762%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 font-family=%27Arial%27 font-weight=%27bold%27%3E🌳✨🦉🎮%3C/text%3E%3Ctext x=%27270%27 y=%27420%27 font-size=%2738%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 font-family=%27Arial%27%3E🎵🎨🎯🧩%3C/text%3E%3C/svg%3E",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270%200%201024%20600%27%3E%3Crect fill=%27%23FFF9F0%27 width=%271024%27 height=%27600%27/%3E%3Ctext x=%27512%27 y=%27300%27 font-size=%27120%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 font-family=%27Arial%27 font-weight=%27bold%27%3E🌳✨%3C/text%3E%3C/svg%3E",
+      "sizes": "1024x600",
+      "type": "image/svg+xml",
+      "form_factor": "wide"
+    }
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270%200%20192%20192%27%3E%3Crect fill=%27%2332CD32%27 width=%27192%27 height=%27192%27 rx=%2745%27/%3E%3Ctext x=%2796%27 y=%27120%27 font-size=%2798%27 text-anchor=%27middle%27%3E🌳%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270%200%20512%20512%27%3E%3Crect fill=%27%2332CD32%27 width=%27512%27 height=%27512%27 rx=%27120%27/%3E%3Ctext x=%27256%27 y=%27320%27 font-size=%27280%27 text-anchor=%27middle%27%3E🌳%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Новая игра",
+      "short_name": "Играть",
+      "description": "Запустить новую игру",
+      "url": "./index.html?shortcut=play",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270%200%20192%20192%27%3E%3Crect fill=%27%2332CD32%27 width=%27192%27 height=%27192%27 rx=%2745%27/%3E%3Ctext x=%2796%27 y=%27120%27 font-size=%2798%27 text-anchor=%27middle%27%3E🎮%3C/text%3E%3C/svg%3E",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Статистика",
+      "short_name": "Статистика",
+      "description": "Посмотреть статистику",
+      "url": "./index.html?shortcut=stats",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270%200%20192%20192%27%3E%3Crect fill=%27%2332CD32%27 width=%27192%27 height=%27192%27 rx=%2745%27/%3E%3Ctext x=%2796%27 y=%27120%27 font-size=%2798%27 text-anchor=%27middle%27%3E📊%3C/text%3E%3C/svg%3E",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
